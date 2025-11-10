@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Backend generated files
+backend/uploads/
+backend/chunks/
+backend/dist/
+backend/uploads.db
+backend/*.db
+
+# Frontend build
+frontend/dist/
+
+# Vercel (deprecated)
+.vercel
+api/
+lib/
+vercel.json
+*.vercel.json
+
+# TypeScript
+*.tsbuildinfo
+.tsbuildinfo
+
+# Build scripts (deprecated)
+build*.js
+build.sh
+minimal-build.js
